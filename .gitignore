@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Environment (sensitive)
+.env
+.env.*
+!.env.example
+
+# Database (local data)
+db/*.db
+db/*.sqlite
+db/*.sqlite3
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor / IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Debug
+*.tsbuildinfo
